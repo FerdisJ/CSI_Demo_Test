@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="CSI_Demo_Test.Application/CSI_Demo_Test.Application.csproj" Id="8382589a-9c97-4f41-9d93-e64129f80122" />
+  <Project Path="CSI_Demo_Test.Domain/CSI_Demo_Test.Domain.csproj" Id="3b515e24-9f4c-44fd-858a-57db5dcf4224" />
+  <Project Path="CSI_Demo_Test.Infrastructure/CSI_Demo_Test.Infrastructure.csproj" Id="8d4e3e6f-632d-46d6-84d1-7c34f824e2a6" />
+  <Project Path="CSI_Demo_Test.Shared/CSI_Demo_Test.Shared.csproj" Id="13c54bc2-5b6e-4a06-a54d-2c3d11d42c27" />
+  <Project Path="CSI_Demo_Test/CSI_Demo_Test.API.csproj" />
+</Solution>
